@@ -274,7 +274,7 @@ const No2LineChart = () => {
           borderRadius: "5px",
         }}
       >
-        Current AQI for NO2: {data[data.length - 1]?.aqi || 0}
+        AQI for NO2: {data[data.length - 1]?.aqi || 0}
       </div>
     </div>
   );
